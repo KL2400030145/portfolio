@@ -58,11 +58,10 @@ export const portfolioData = {
     },
     {
       id: 2,
-      title: "Student Performance Prediction System",
-      technologies: ["Python", "Streamlit", "Machine Learning"],
+      title: "Student Performance Prediction",
+      technologies: ["Python", "Machine Learning", "Data Analysis", "Streamlit"],
       description: [
-        "Built a Python-based machine learning application with Streamlit to analyze student performance data and generate predictions from relevant academic inputs.",
-        "Designed an interactive dashboard to present prediction results and performance insights through a user-friendly interface."
+        "Developed a machine learning application to predict student academic performance using input data and predictive analysis."
       ],
       github: "https://github.com/KL2400030145/student-performance-prediction",
       demo: "https://student-performance-prediction-system-l.streamlit.app/"
@@ -77,6 +76,34 @@ export const portfolioData = {
       ],
       github: "https://github.com/KL2400030145/Agri-Sustain",
       demo: "https://agri-sustain.vercel.app/"
+    },
+    {
+      id: 4,
+      title: "StudyCircle – Student Collaboration Platform",
+      technologies: ["Java", "Spring Boot", "React.js", "PostgreSQL", "Redis", "WebSockets"],
+      description: [
+        "Built a platform for student collaboration, group messaging, and learning resource sharing."
+      ],
+      github: "https://github.com/KL2400030145/Study-Circle",
+      demo: "https://study-circle-seven.vercel.app/"
+    },
+    {
+      id: 5,
+      title: "FlowOps – Inventory Management System",
+      technologies: ["Java", "Spring Boot", "React.js", "H2", "REST APIs"],
+      description: [
+        "Built an inventory system to manage product records and track stock levels. Developed Spring Boot REST APIs with H2 database integration for inventory operations."
+      ],
+      github: "https://github.com/KL2400030145/FlowOps",
+      demo: "https://flow-ops-teal.vercel.app/"
+    },
+    {
+      id: 6,
+      title: "Global Sports Hub",
+      technologies: [],
+      description: [],
+      github: "https://github.com/KL2400030145/SportsTracker",
+      demo: "https://sports-tracker-hazel.vercel.app/"
     }
   ],
 
@@ -105,8 +132,7 @@ export const portfolioData = {
       name: "Smart India Hackathon 2026",
       team: "Skill Sale",
       description: "Contributed to the Skill Sale team project and collaborated on project planning and solution design.",
-      participation: "Team Project",
-      github: "https://github.com/KL2400030145/SkillSale"
+      participation: "Team Project"
     },
     { name: "Smart India Hackathon (SIH) 2025" },
     { name: "Guidewire DevTrails Hackathon" },

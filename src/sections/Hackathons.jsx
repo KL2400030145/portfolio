@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code, Code2, ExternalLink } from 'lucide-react';
+import { Code2, ExternalLink } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import './Hackathons.css';
 
@@ -79,19 +79,6 @@ export default function Hackathons() {
                     ))}
                   </ul>
                 )}
-                {hackathon.github && (
-                    <div className="hackathon-links">
-                      <a
-                        href={hackathon.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn btn-small"
-                      >
-                        <Code size={14} />
-                        GitHub
-                      </a>
-                    </div>
-                  )}
               </div>
             </motion.article>
           ))}
